@@ -1,8 +1,8 @@
 {
   "season": "2026/2",
   "seasonStart": "2026-09-27",
-  "updatedAt": "2026-10-11T12:00:00.000Z",
-  "pointsAsOf": "2026-10-11T00:00:00.000Z",
+  "updatedAt": "2026-12-06T12:00:00.000Z",
+  "pointsAsOf": "2026-11-21T00:00:00.000Z",
   "participants": [
     {
       "id": 1,
@@ -95,6 +95,21 @@
           "date": "2026-10-11",
           "type": "igreja",
           "addedAt": "2026-10-11T12:00:00.000Z"
+        },
+        {
+          "date": "2026-11-21",
+          "type": "embaixada",
+          "addedAt": "2026-11-21T12:00:00.000Z"
+        },
+        {
+          "date": "2026-12-05",
+          "type": "embaixada",
+          "addedAt": "2026-12-05T12:00:00.000Z"
+        },
+        {
+          "date": "2026-11-29",
+          "type": "igreja",
+          "addedAt": "2026-11-29T12:00:00.000Z"
         }
       ],
       "visitors": [
@@ -197,6 +212,26 @@
           "date": "2026-10-11",
           "type": "igreja",
           "addedAt": "2026-10-11T12:00:00.000Z"
+        },
+        {
+          "date": "2026-11-21",
+          "type": "embaixada",
+          "addedAt": "2026-11-21T12:00:00.000Z"
+        },
+        {
+          "date": "2026-12-05",
+          "type": "embaixada",
+          "addedAt": "2026-12-05T12:00:00.000Z"
+        },
+        {
+          "date": "2026-11-29",
+          "type": "igreja",
+          "addedAt": "2026-11-29T12:00:00.000Z"
+        },
+        {
+          "date": "2026-12-06",
+          "type": "igreja",
+          "addedAt": "2026-12-06T12:00:00.000Z"
         }
       ],
       "visitors": [],
@@ -206,6 +241,12 @@
           "grade": 10,
           "date": "2026-10-11",
           "addedAt": "2026-10-11T12:00:00.000Z"
+        },
+        {
+          "lesson": 2,
+          "grade": 10,
+          "date": "2026-12-06",
+          "addedAt": "2026-12-06T12:00:00.000Z"
         }
       ],
       "lessonItems": []
@@ -291,6 +332,16 @@
           "date": "2026-10-04",
           "type": "embaixada",
           "addedAt": "2026-10-04T12:00:00.000Z"
+        },
+        {
+          "date": "2026-11-21",
+          "type": "embaixada",
+          "addedAt": "2026-11-21T12:00:00.000Z"
+        },
+        {
+          "date": "2026-12-05",
+          "type": "embaixada",
+          "addedAt": "2026-12-05T12:00:00.000Z"
         }
       ],
       "visitors": [],
@@ -328,6 +379,11 @@
           "date": "2026-10-11",
           "type": "embaixada",
           "addedAt": "2026-10-11T12:00:00.000Z"
+        },
+        {
+          "date": "2026-12-06",
+          "type": "igreja",
+          "addedAt": "2026-12-06T12:00:00.000Z"
         }
       ],
       "visitors": [],
@@ -337,8 +393,34 @@
           "grade": 9,
           "date": "2026-10-11",
           "addedAt": "2026-10-11T12:00:00.000Z"
+        },
+        {
+          "lesson": 2,
+          "grade": 9.2,
+          "date": "2026-12-06",
+          "addedAt": "2026-12-06T12:00:00.000Z"
         }
       ],
+      "lessonItems": []
+    },
+    {
+      "id": 5,
+      "name": "Felipe",
+      "memorizedVerses": [],
+      "attendance": [
+        {
+          "date": "2026-11-21",
+          "type": "embaixada",
+          "addedAt": "2026-11-21T12:00:00.000Z"
+        },
+        {
+          "date": "2026-12-05",
+          "type": "embaixada",
+          "addedAt": "2026-12-05T12:00:00.000Z"
+        }
+      ],
+      "visitors": [],
+      "exams": [],
       "lessonItems": []
     }
   ]
