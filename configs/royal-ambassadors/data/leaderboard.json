@@ -1,8 +1,8 @@
 {
   "season": "2026/2",
   "seasonStart": "2026-09-27",
-  "updatedAt": "2026-12-13T12:00:00.000Z",
-  "pointsAsOf": "2026-11-21T00:00:00.000Z",
+  "updatedAt": "2026-12-20T12:00:00.000Z",
+  "pointsAsOf": "2026-12-16T00:00:00.000Z",
   "participants": [
     {
       "id": 1,
@@ -115,6 +115,16 @@
           "date": "2026-12-13",
           "type": "igreja",
           "addedAt": "2026-12-13T12:00:00.000Z"
+        },
+        {
+          "date": "2026-12-19",
+          "type": "embaixada",
+          "addedAt": "2026-12-19T12:00:00.000Z"
+        },
+        {
+          "date": "2026-12-20",
+          "type": "igreja",
+          "addedAt": "2026-12-20T12:00:00.000Z"
         }
       ],
       "visitors": [
@@ -255,6 +265,21 @@
           "date": "2026-12-13",
           "type": "igreja",
           "addedAt": "2026-12-13T12:00:00.000Z"
+        },
+        {
+          "date": "2026-12-19",
+          "type": "embaixada",
+          "addedAt": "2026-12-19T12:00:00.000Z"
+        },
+        {
+          "date": "2026-12-20",
+          "type": "igreja",
+          "addedAt": "2026-12-20T12:00:00.000Z"
+        },
+        {
+          "date": "2026-12-20",
+          "type": "igreja",
+          "addedAt": "2026-12-20T12:00:00.000Z"
         }
       ],
       "visitors": [],
@@ -365,6 +390,26 @@
           "date": "2026-12-05",
           "type": "embaixada",
           "addedAt": "2026-12-05T12:00:00.000Z"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "igreja",
+          "addedAt": "2026-12-16T12:00:00.000Z"
+        },
+        {
+          "date": "2026-12-19",
+          "type": "embaixada",
+          "addedAt": "2026-12-19T12:00:00.000Z"
+        },
+        {
+          "date": "2026-12-20",
+          "type": "igreja",
+          "addedAt": "2026-12-20T12:00:00.000Z"
+        },
+        {
+          "date": "2026-12-20",
+          "type": "igreja",
+          "addedAt": "2026-12-20T12:00:00.000Z"
         }
       ],
       "visitors": [],
@@ -414,6 +459,21 @@
           "date": "2026-12-06",
           "type": "igreja",
           "addedAt": "2026-12-06T12:00:00.000Z"
+        },
+        {
+          "date": "2026-12-19",
+          "type": "embaixada",
+          "addedAt": "2026-12-19T12:00:00.000Z"
+        },
+        {
+          "date": "2026-12-20",
+          "type": "igreja",
+          "addedAt": "2026-12-20T12:00:00.000Z"
+        },
+        {
+          "date": "2026-12-20",
+          "type": "igreja",
+          "addedAt": "2026-12-20T12:00:00.000Z"
         }
       ],
       "visitors": [],
@@ -447,6 +507,11 @@
           "date": "2026-12-05",
           "type": "embaixada",
           "addedAt": "2026-12-05T12:00:00.000Z"
+        },
+        {
+          "date": "2026-12-19",
+          "type": "embaixada",
+          "addedAt": "2026-12-19T12:00:00.000Z"
         }
       ],
       "visitors": [],
